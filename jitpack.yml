@@ -1,0 +1,9 @@
+jdk:
+  - openjdk17
+
+install:
+  - ./gradlew :core:generic-data:publishToMavenLocal
+  - ./gradlew :core:coroutines:publishToMavenLocal
+  - ./gradlew :core:compose:publishToMavenLocal
+  - ./gradlew :core:tools:publishToMavenLocal
+  - ./gradlew :core:theme:publishToMavenLocal

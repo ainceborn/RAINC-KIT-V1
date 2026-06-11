@@ -1,0 +1,5 @@
+<resources>
+    <string name="user_id">User Id</string>
+    <string name="no_message_here_yet">No message here yet…</string>
+    <string name="let_is_sent_first_message">Let\'s send first message</string>
+</resources>
